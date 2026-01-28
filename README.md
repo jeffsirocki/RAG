@@ -30,6 +30,9 @@ Index the default PDF and ask a question:
 
 ```bash
 python rag.py --query "Does Jeff Sirocki have experience with Agentic RAG?"
+
+#If it misses, try bumping retrieval:
+python rag.py --rebuild --query "Does Jeff Sirocki have experience with RAG?" --top-k 10
 ```
 
 Optional flags:
@@ -43,3 +46,4 @@ python rag.py --rebuild --query "Rebuild the index and ask"
 
 - The FAISS index is stored in `tmp/faiss_index`.
 - Use `--rebuild` if you change the PDF or want to refresh embeddings.
+- RAG queries get keyword expansion to improve retrieval for related terms.
