@@ -1,0 +1,7 @@
+langchain
+langchain-groq
+langchain-huggingface
+faiss-cpu
+pypdf
+python-dotenv
+sentence-transformers
